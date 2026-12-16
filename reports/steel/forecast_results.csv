@@ -1,0 +1,4 @@
+model,n_evaluated,mae,rmse,mape,mape_excluded_zeros
+Persistence (t-1),5156,4.9954,11.6387,19.29,0
+Seasonal naive (t-96),5156,14.6174,26.9966,137.78,0
+XGBoost,5156,3.9423,8.0178,20.21,0

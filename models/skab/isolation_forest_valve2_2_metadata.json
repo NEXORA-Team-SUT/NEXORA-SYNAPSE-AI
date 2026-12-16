@@ -1,0 +1,22 @@
+{
+  "subset": "valve2",
+  "file_id": "2",
+  "train_rows": 451,
+  "test_rows": 678,
+  "n_true_anom": 395,
+  "features": [
+    "acc1",
+    "acc2",
+    "curr",
+    "pres",
+    "temp",
+    "therm",
+    "volt",
+    "flow"
+  ],
+  "contamination": 0.05,
+  "train_frac": 0.4,
+  "saved_at": "2026-12-16T15:18:57.635575",
+  "model_file": "isolation_forest_valve2_2.joblib",
+  "scaler_file": "isolation_forest_valve2_2_scaler.joblib"
+}

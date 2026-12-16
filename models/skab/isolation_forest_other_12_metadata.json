@@ -1,0 +1,22 @@
+{
+  "subset": "other",
+  "file_id": "12",
+  "train_rows": 419,
+  "test_rows": 629,
+  "n_true_anom": 309,
+  "features": [
+    "acc1",
+    "acc2",
+    "curr",
+    "pres",
+    "temp",
+    "therm",
+    "volt",
+    "flow"
+  ],
+  "contamination": 0.05,
+  "train_frac": 0.4,
+  "saved_at": "2026-12-16T15:19:00.293230",
+  "model_file": "isolation_forest_other_12.joblib",
+  "scaler_file": "isolation_forest_other_12_scaler.joblib"
+}
