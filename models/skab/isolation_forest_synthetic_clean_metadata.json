@@ -1,0 +1,22 @@
+{
+  "subset": "synthetic",
+  "file_id": "clean",
+  "train_rows": 80,
+  "test_rows": 120,
+  "n_true_anom": 120,
+  "features": [
+    "acc1",
+    "acc2",
+    "curr",
+    "pres",
+    "temp",
+    "therm",
+    "volt",
+    "flow"
+  ],
+  "contamination": 0.05,
+  "train_frac": 0.4,
+  "saved_at": "2026-12-16T19:45:01.915651",
+  "model_file": "isolation_forest_synthetic_clean.joblib",
+  "scaler_file": "isolation_forest_synthetic_clean_scaler.joblib"
+}
