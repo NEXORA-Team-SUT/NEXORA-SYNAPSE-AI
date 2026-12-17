@@ -16,7 +16,7 @@
   ],
   "contamination": 0.05,
   "train_frac": 0.4,
-  "saved_at": "2026-12-16T15:19:00.293230",
+  "saved_at": "2026-12-16T21:40:51.913449",
   "model_file": "isolation_forest_other_12.joblib",
   "scaler_file": "isolation_forest_other_12_scaler.joblib"
 }
